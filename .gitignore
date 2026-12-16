@@ -31,3 +31,7 @@ app/.runtime-resources/
 app/.cache/
 app/target/
 app/src-tauri/target/
+
+# Bun lockfiles (generated at install time)
+bun.lock
+extension/bun.lock
